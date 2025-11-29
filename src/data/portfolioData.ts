@@ -79,10 +79,10 @@
 // ];
 
 export const personalInfo = {
-  name: "Anmol Walia",
+  name: "xyz",
   title: "MERN Stack Developer",
   about: "I build modern, fast, animated web applications using React, Node, Express & MongoDB. I focus on UI/UX, performance, and clean scalable code.",
-  email: "anmolwalia@example.com",
+  email: "xyz@example.com",
   phone: "+91 XXXXXXX",
   location: "India",
   social: {
